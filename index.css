@@ -1,0 +1,109 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f8fafc;
+}
+
+h2 {
+  display: flex;
+  justify-content: center;
+  color: #0f172a;
+  font-weight: 700;
+}
+
+p {
+  color: #64748b;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+.container {
+  background-color: #ffffff;
+  padding: 2rem;
+  border-radius: 1rem;
+  min-height: 45vh;
+  width: 40vh;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+form {
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
+
+form,
+input,
+button,
+select {
+  width: 100%;
+  border: none;
+  outline: none;
+  border-radius: 0.8rem;
+}
+
+form input {
+  border: 1px solid #cbd5e1;
+  height: 3rem;
+  font-size: 1rem;
+  padding-left: 0.6rem;
+}
+
+.drop-down {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 2rem;
+}
+
+.select-conatiner img {
+  max-width: 2.1rem;
+}
+
+.select-conatiner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 0.8rem;
+  border: 1px solid #cbd5e1;
+}
+
+.select-conatiner select {
+  font-size: 1rem;
+  width: auto;
+}
+
+.drop-down i {
+  margin-top: 1.5rem;
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.msg {
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+  color: #64748b;
+  display: flex;
+  justify-content: center;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+button {
+  height: 3rem;
+  background-color: #2563eb;
+  color: #ffff;
+  font-size: 1.2rem;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #1d4ed8;
+  cursor: pointer;
+}
